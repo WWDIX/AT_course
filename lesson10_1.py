@@ -14,6 +14,18 @@
 # iuy qnikkgxvxfxtxv
 
 import random
+import string
 
 
 # Здесь пишем код
+def generate_random_name():
+    while True:
+        word = ''.join(random.choices(string.ascii_letters, k=random.randint(1, 15)))
+        word2 = ''.join(random.choices(string.ascii_letters, k=random.randint(1, 15)))
+        yield f'{word} {word2}'
+
+gen = generate_random_name()
+print(next(gen))
+print(next(gen))
+print(next(gen))
+print(next(gen))
