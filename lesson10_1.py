@@ -33,7 +33,7 @@ import string
 
 def generate_random_name():
     choices = random.choices
-    randrange = random.randrange          # будет быстрее при обращении к модулям через локалки
+    randrange = random.randrange          # будет быстрее при обращении к локалкам
     letters = string.ascii_letters
 
     while True:
